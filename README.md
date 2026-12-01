@@ -1,4 +1,4 @@
-
+**Live app:** https://student-performance-meenu.streamlit.app
 # Student Performance Analysis
 
 Exploring which factors are linked to students' final grades, using Python.
@@ -27,3 +27,4 @@ Python, pandas, matplotlib, Google Colab
 
 ## Files
 - `Student-performance-analysis` notebook: the full code and charts
+
