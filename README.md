@@ -18,6 +18,7 @@ Python, pandas, matplotlib, Google Colab
 - Students who studied more tended to score higher (correlation 0.25), but the gain levels off after study time 2.
 - Past failures were the strongest factor of the three (correlation -0.39). Students with no past failures averaged 12.5 out of 20, versus about 8 to 9 for those with any.
 - Absences showed almost no relationship with final grade (correlation -0.09).
+- - Earlier-period grades were by far the best predictors of the final grade (G1: 0.83, G2: 0.92), much stronger than study time, absences or past failures.
 
 ## Limitations
 - These are correlations, not proof of cause.
